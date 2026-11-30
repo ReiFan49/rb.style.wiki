@@ -44,6 +44,6 @@
 - `config-structure` Rails RuboCop configuration (`rails.yml`) temporarily, in-case there'll be a use in the future...
 
 [unreleased]: https://github.com/ReiFan49/rb.style/compare/v0.0.2...HEAD
-[0.0.2.0]: https://github.com/ReiFan49/rb.style/compare/v0.0.1...v0.0.2
+[0.0.2]: https://github.com/ReiFan49/rb.style/compare/v0.0.1...v0.0.2
 [0.0.1.1]: https://github.com/ReiFan49/rb.style/compare/v0.0.0...v0.0.1
 [0.0.1.0]: https://github.com/ReiFan49/rb.style/release/tag/v0.0.0
